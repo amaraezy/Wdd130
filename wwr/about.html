@@ -16,17 +16,14 @@
 
     <!-- Header with CSS Grid -->
     <header>
-
         <div class="logo">
             <img src="images/wwr-logo.jpg" alt="wwr logo" width="200">
         </div>
         <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="trips.html">Trips</a></li>
-                <li><a href="contact.html">Contact Us</a></li>
-            </ul>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="trips.html">Trips</a>
+            <a href="contact.html">Contact Us</a>
         </nav>
     </header>
     <main>
@@ -57,30 +54,35 @@
                     families, tourists, and adventure seekers from all over the world.</p>
             </div>
         </section>
-        <!-- Adventure section with 5 layout images horizontally -->
-        <section class="adventure-section">
-            <h2>Adventure Awaits You! </h2>
-            <div class="adventure-grid">
-                <figure>
+        <!-- CSS GRID LAYOUT WITH 2+ image -->
+        <section class="grid-section">
+            <h2 class="section-title">Adventure Awaits You! </h2>
+            <div class="grid-container">
+                <!--Gird item -->
+                <div class="grid-item">
                     <img src="images/rafting1.jpg" alt="Los Dientes">
                     <figcaption>Los Dientes</figcaption>
-                </figure>
-                <figure>
+                </div>
+                <!--Grid item 2-->
+                <div class="grid-item">
                     <img src="images/rafting2.jpg" alt="Big Mallard">
                     <figcaption>Big Mallard</figcaption>
-                </figure>
-                <figure>
+                </div>
+                <!--Grid item 3-->
+                <div class="grid-item">
                     <img src="images/rafting3.jpg" alt="Wave Chasers">
                     <figcaption>Wave Chasers</figcaption>
-                </figure>
-                <figure>
+                </div>
+                <!--Grid item 4-->
+                <div class="grid-item">
                     <img src="images/rafting4.jpg" alt="Splash Junkies">
                     <figcaption>Splash Junkies</figcaption>
-                </figure>
-                <figure>
+                </div>
+                <!--Grid item 5 to show grid flexibility-->
+                <div class="grid-item">
                     <img src="images/rafting5.jpg" alt="River Rampage">
                     <figcaption>River Rampage</figcaption>
-                </figure>
+                </div>
             </div>
         </section>
     </main>
