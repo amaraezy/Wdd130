@@ -6,7 +6,7 @@
 
 body {
     font-size: 16px;
-    font-family: R0boto, Arial, sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 nav {
@@ -49,15 +49,35 @@ h1 {
 }
 
 img {
-    width: 150px;
+    width: 400px;
     height: auto;
     border: 1px solid black;
     padding: 2x;
     box-shadow: 0 0 30px gray;
 }
 
+img {
+    background: #fefaf5;
+    padding: 1.8rem 2rem;
+    border-radius: 1.8rem;
+    margin-bottom: 2.5rem;
+    border-left: 8px solid #2c6e4f;
+    box-shadow: 0 6px 12px -8px rgba(0, 0, 0, 0.08);
+    font-size: 1.08rem;
+    color: #2c3e2f;
+    transition: all 0.2s;
+}
+
+.bio-text p {
+    margin-bottom: 1rem;
+}
+
 p {
     padding: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 main {
@@ -99,11 +119,12 @@ footer {
 
 main img {
     float: right;
-    margin-left: 20px;
+    margin-left: 50px;
     /*Adds space between image and text*/
     margin-bottom: 10px;
     /*prevent text from touching the image bottom*/
-    width: 200px;
+    width: 400px;
+    height: auto;
     /* adjust size as needed*/
 }
 
@@ -122,4 +143,18 @@ aside h3 {
     background-color: rgb(0 0 0 0.6);
     padding: 5px 12px;
     border-radius: 4px;
+}
+
+/* footer / motivation */
+.motivation-footer {
+    margin-top: 2.8rem;
+    background: linear-gradient(120deg, #f3ede3, #fff7ed);
+    border-radius: 1.8rem;
+    padding: 1.6rem 2rem;
+    text-align: center;
+    font-style: italic;
+    border-top: 2px solid #f7c35c;
+    font-weight: 450;
+    color: #2b4b35;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
 }
